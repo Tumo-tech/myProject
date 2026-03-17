@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harmony House — Premium Student Accommodation</title>
+  <meta name="description" content="Harmony House offers safe, affordable, and high-quality student accommodation. Experience comfort, security, and community." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon"><i class="fa-solid fa-house-chimney"></i></span>
+        <span class="logo-text">Harmony<span class="gold">House</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#rooms" class="nav-link">Rooms</a></li>
+        <li><a href="#facilities" class="nav-link">Facilities</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#" class="nav-cta" id="navBookBtn">Book Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Premium Student Living</p>
+      <h1 class="hero-headline reveal">Your Perfect Student<br /><em>Living Experience</em></h1>
+      <p class="hero-tagline reveal">Comfort. Security. Community. — Everything a student needs to thrive.</p>
+      <div class="hero-actions reveal">
+        <a href="#rooms" class="btn btn-gold">View Rooms</a>
+        <a href="#" class="btn btn-outline" id="heroBookBtn">Book Now</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item reveal">
+        <span class="stat-number" data-target="500">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Happy Students</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal">
+        <span class="stat-number" data-target="12">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Years of Excellence</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal">
+        <span class="stat-number" data-target="98">0</span><span class="stat-plus">%</span>
+        <span class="stat-label">Satisfaction Rate</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRUST STRIP ===== -->
+  <div class="trust-strip">
+    <div class="container">
+      <div class="trust-items">
+        <div class="trust-item">
+          <i class="fa-solid fa-award"></i>
+          <span>Award-Winning Accommodation</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <i class="fa-solid fa-bolt"></i>
+          <span>Instant Booking Confirmation</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>Fully Insured &amp; Licensed</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <i class="fa-solid fa-headset"></i>
+          <span>24/7 Resident Support</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images reveal">
+          <div class="about-img-main">
+            <img src="images/room-premium.jpg" alt="Premium room interior" loading="lazy" />
+          </div>
+          <div class="about-img-secondary">
+            <img src="images/common-area.webp" alt="Common area" loading="lazy" />
+          </div>
+          <div class="about-badge">
+            <span class="badge-number">12</span>
+            <span class="badge-text">Years of<br/>Excellence</span>
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <p class="section-eyebrow">About Us</p>
+          <h2 class="section-title">A Home Away<br /><em>From Home</em></h2>
+          <p class="about-description">
+            Harmony House was founded with a singular vision: to create student accommodation that goes beyond four walls. We believe every student deserves a living space that inspires focus, fosters friendships, and feels genuinely like home.
+          </p>
+          <p class="about-description">
+            Nestled in a prime location close to major universities, we offer thoughtfully designed rooms, world-class amenities, and a vibrant community that supports academic success and personal growth.
+          </p>
+          <div class="about-mission">
+            <div class="mission-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <div>
+              <h4>Our Mission</h4>
+              <p>To provide safe, affordable, and high-quality student accommodation that empowers students to focus on what matters most — their education and wellbeing.</p>
+            </div>
+          </div>
+          <div class="about-values">
+            <div class="value-item">
+              <i class="fa-solid fa-lock"></i>
+              <span>Safe &amp; Secure</span>
+            </div>
+            <div class="value-item">
+              <i class="fa-solid fa-tag"></i>
+              <span>Affordable</span>
+            </div>
+            <div class="value-item">
+              <i class="fa-solid fa-star"></i>
+              <span>Premium Quality</span>
+            </div>
+            <div class="value-item">
+              <i class="fa-solid fa-users"></i>
+              <span>Community</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ROOMS & PRICING SECTION ===== -->
+  <section class="rooms section" id="rooms">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Rooms &amp; Pricing</p>
+        <h2 class="section-title">Choose Your<br /><em>Perfect Space</em></h2>
+        <p class="section-subtitle">All rooms include high-speed WiFi, fully furnished interiors, and 24/7 security. Choose the plan that suits your lifestyle.</p>
+      </div>
+      <div class="rooms-grid">
+
+        <!-- Single Room -->
+        <div class="room-card reveal">
+          <div class="room-img-wrap">
+            <img src="images/room-single.jpg" alt="Single Room" loading="lazy" />
+            <div class="room-badge">Popular</div>
+          </div>
+          <div class="room-body">
+            <h3 class="room-type">Single Room</h3>
+            <p class="room-desc">A private, cozy space designed for focused study and restful sleep. Perfect for students who value personal space.</p>
+            <div class="room-price">
+              <span class="price-amount">$450</span>
+              <span class="price-period">/ month</span>
+            </div>
+            <ul class="room-features">
+              <li><i class="fa-solid fa-check"></i> Private en-suite bathroom</li>
+              <li><i class="fa-solid fa-check"></i> High-speed WiFi included</li>
+              <li><i class="fa-solid fa-check"></i> Fully furnished &amp; study desk</li>
+              <li><i class="fa-solid fa-check"></i> Wardrobe &amp; storage</li>
+              <li><i class="fa-solid fa-check"></i> 24/7 security access</li>
+              <li><i class="fa-solid fa-check"></i> Weekly housekeeping</li>
+            </ul>
+            <a href="#" class="btn btn-gold btn-full room-book-btn">Book This Room</a>
+          </div>
+        </div>
+
+        <!-- Shared Room -->
+        <div class="room-card reveal">
+          <div class="room-img-wrap">
+            <img src="images/room-shared.jpg" alt="Shared Room" loading="lazy" />
+          </div>
+          <div class="room-body">
+            <h3 class="room-type">Shared Room</h3>
+            <p class="room-desc">A social and budget-friendly option for students who enjoy meeting new people and building lasting friendships.</p>
+            <div class="room-price">
+              <span class="price-amount">$280</span>
+              <span class="price-period">/ month</span>
+            </div>
+            <ul class="room-features">
+              <li><i class="fa-solid fa-check"></i> Shared room (2 students)</li>
+              <li><i class="fa-solid fa-check"></i> High-speed WiFi included</li>
+              <li><i class="fa-solid fa-check"></i> Fully furnished &amp; study desk</li>
+              <li><i class="fa-solid fa-check"></i> Shared bathroom</li>
+              <li><i class="fa-solid fa-check"></i> 24/7 security access</li>
+              <li><i class="fa-solid fa-check"></i> Bi-weekly housekeeping</li>
+            </ul>
+            <a href="#" class="btn btn-outline-dark btn-full room-book-btn">Book This Room</a>
+          </div>
+        </div>
+
+        <!-- Premium Suite -->
+        <div class="room-card room-card--premium reveal">
+          <div class="room-img-wrap">
+            <img src="images/room-premium.jpg" alt="Premium Suite" loading="lazy" />
+            <div class="room-badge room-badge--gold">Premium</div>
+          </div>
+          <div class="room-body">
+            <h3 class="room-type">Premium Suite</h3>
+            <p class="room-desc">An elevated living experience with superior finishes, extra space, and exclusive amenities for the discerning student.</p>
+            <div class="room-price">
+              <span class="price-amount">$750</span>
+              <span class="price-period">/ month</span>
+            </div>
+            <ul class="room-features">
+              <li><i class="fa-solid fa-check"></i> Spacious private suite</li>
+              <li><i class="fa-solid fa-check"></i> Ultra-fast dedicated WiFi</li>
+              <li><i class="fa-solid fa-check"></i> Premium furnishings &amp; decor</li>
+              <li><i class="fa-solid fa-check"></i> Private en-suite bathroom</li>
+              <li><i class="fa-solid fa-check"></i> Smart TV &amp; mini fridge</li>
+              <li><i class="fa-solid fa-check"></i> Daily housekeeping</li>
+            </ul>
+            <a href="#" class="btn btn-gold btn-full room-book-btn">Book This Room</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FACILITIES SECTION ===== -->
+  <section class="facilities section" id="facilities">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Facilities &amp; Amenities</p>
+        <h2 class="section-title">Everything You<br /><em>Need to Thrive</em></h2>
+        <p class="section-subtitle">We've thought of every detail so you can focus on your studies and enjoy your student life to the fullest.</p>
+      </div>
+      <div class="facilities-grid">
+        <div class="facility-card reveal">
+          <div class="facility-icon"><i class="fa-solid fa-wifi"></i></div>
+          <h4>High-Speed WiFi</h4>
+          <p>Gigabit internet throughout the entire building, ensuring seamless streaming and video calls.</p>
+        </div>
+        <div class="facility-card reveal">
+          <div class="facility-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h4>24/7 Security</h4>
+          <p>CCTV surveillance, key-card access, and on-site security personnel for your peace of mind.</p>
+        </div>
+        <div class="facility-card reveal">
+          <div class="facility-icon"><i class="fa-solid fa-book-open"></i></div>
+          <h4>Study Lounge</h4>
+          <p>Dedicated quiet study areas with ergonomic seating, whiteboards, and printing facilities.</p>
+        </div>
+        <div class="facility-card reveal">
+          <div class="facility-icon"><i class="fa-solid fa-shirt"></i></div>
+          <h4>Laundry Room</h4>
+          <p>Modern washers and dryers available 24/7 with a convenient mobile booking app.</p>
+        </div>
+        <div class="facility-card reveal">
+          <div class="facility-icon"><i class="fa-solid fa-utensils"></i></div>
+          <h4>Shared Kitchen</h4>
+          <p>Fully equipped communal kitchens with modern appliances, ample storage, and dining areas.</p>
+        </div>
+        <div class="facility-card reveal">
+          <div class="facility-icon"><i class="fa-solid fa-car"></i></div>
+          <h4>Secure Parking</h4>
+          <p>Covered, monitored parking bays for residents with vehicles, including bicycle storage.</p>
+        </div>
+        <div class="facility-card reveal">
+          <div class="facility-icon"><i class="fa-solid fa-dumbbell"></i></div>
+          <h4>Fitness Center</h4>
+          <p>A well-equipped gym with cardio machines, free weights, and yoga space — free for residents.</p>
+        </div>
+        <div class="facility-card reveal">
+          <div class="facility-icon"><i class="fa-solid fa-couch"></i></div>
+          <h4>Social Lounge</h4>
+          <p>Vibrant communal spaces for relaxation, socializing, and community events throughout the year.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY SECTION ===== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Gallery</p>
+        <h2 class="section-title">See Life at<br /><em>Harmony House</em></h2>
+        <p class="section-subtitle">A glimpse into the spaces, amenities, and community that make Harmony House truly special.</p>
+      </div>
+      <div class="gallery-filter reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="rooms">Rooms</button>
+        <button class="filter-btn" data-filter="common">Common Areas</button>
+        <button class="filter-btn" data-filter="exterior">Exterior</button>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal" data-category="rooms">
+          <img src="images/room-single.jpg" alt="Single Room" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>Single Room</span>
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+          </div>
+        </div>
+        <div class="gallery-item gallery-item--tall reveal" data-category="rooms">
+          <img src="images/room-premium.jpg" alt="Premium Suite" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>Premium Suite</span>
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-category="common">
+          <img src="images/common-area.webp" alt="Common Area" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>Common Area</span>
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+          </div>
+        </div>
+        <div class="gallery-item gallery-item--wide reveal" data-category="common">
+          <img src="images/lounge.webp" alt="Social Lounge" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>Social Lounge</span>
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-category="exterior">
+          <img src="images/building.jpg" alt="Building" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>Our Building</span>
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-category="common">
+          <img src="images/study-area.jpg" alt="Study Area" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>Study Lounge</span>
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-category="exterior">
+          <img src="images/exterior.webp" alt="Exterior" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>Exterior View</span>
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-category="rooms">
+          <img src="images/kitchen.webp" alt="Kitchen" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>Shared Kitchen</span>
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lightbox-prev" id="lightboxPrev"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="lightbox-next" id="lightboxNext"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImg" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- ===== TESTIMONIALS SECTION ===== -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Student Reviews</p>
+        <h2 class="section-title">What Our Residents<br /><em>Are Saying</em></h2>
+      </div>
+      <div class="testimonials-track-wrap">
+        <div class="testimonials-track" id="testimonialsTrack">
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fa-solid fa-quote-left"></i></div>
+            <p class="testimonial-text">"Living at Harmony House has been the best decision of my university life. The rooms are beautiful, the staff are incredibly helpful, and the community is warm and welcoming. I genuinely feel at home here."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">S</div>
+              <div>
+                <strong>Sarah Mitchell</strong>
+                <span>3rd Year, Architecture — University of Leeds</span>
+              </div>
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fa-solid fa-quote-left"></i></div>
+            <p class="testimonial-text">"The study lounge and high-speed WiFi made all the difference during exam season. I could focus completely without any distractions. The security measures also gave my parents complete peace of mind."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">J</div>
+              <div>
+                <strong>James Okafor</strong>
+                <span>2nd Year, Computer Science — Manchester University</span>
+              </div>
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fa-solid fa-quote-left"></i></div>
+            <p class="testimonial-text">"I booked the Premium Suite and it exceeded every expectation. The room is spacious, beautifully furnished, and the daily housekeeping is a luxury I never knew I needed. Worth every penny!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">A</div>
+              <div>
+                <strong>Amara Diallo</strong>
+                <span>Postgraduate, Business — London School of Economics</span>
+              </div>
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fa-solid fa-quote-left"></i></div>
+            <p class="testimonial-text">"As an international student, I was nervous about finding accommodation. Harmony House made the entire process seamless. The team was supportive from day one, and I made lifelong friends here."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">L</div>
+              <div>
+                <strong>Liang Wei</strong>
+                <span>1st Year, Medicine — University of Edinburgh</span>
+              </div>
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fa-solid fa-quote-left"></i></div>
+            <p class="testimonial-text">"The shared room option was perfect for my budget without compromising on quality. My roommate became one of my closest friends. The communal kitchen and social events made it a truly enriching experience."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">P</div>
+              <div>
+                <strong>Priya Sharma</strong>
+                <span>2nd Year, Psychology — University of Birmingham</span>
+              </div>
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="testimonials-dots" id="testimonialsDots"></div>
+        <div class="testimonials-nav">
+          <button class="testi-btn" id="testiPrev"><i class="fa-solid fa-arrow-left"></i></button>
+          <button class="testi-btn" id="testiNext"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Contact &amp; Booking</p>
+        <h2 class="section-title">Get in Touch<br /><em>With Us</em></h2>
+        <p class="section-subtitle">Have questions or ready to reserve your room? Our friendly team is here to help.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <h4>Our Location</h4>
+              <p>42 Harmony Lane, University Quarter<br />Leeds, LS2 9JT, United Kingdom</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <p>+44 (0) 113 496 0000</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <p>hello@harmonyhouse.co.uk</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <h4>Office Hours</h4>
+              <p>Monday – Friday: 9:00 AM – 6:00 PM<br />Saturday: 10:00 AM – 3:00 PM</p>
+            </div>
+          </div>
+          <div class="map-placeholder">
+            <div class="map-inner">
+              <i class="fa-solid fa-map-location-dot"></i>
+              <p>42 Harmony Lane, Leeds, LS2 9JT</p>
+              <a href="https://maps.google.com" target="_blank" class="map-link">Open in Google Maps <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3>Send Us a Message</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" name="firstName" placeholder="John" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Doe" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+44 7700 000000" />
+            </div>
+            <div class="form-group">
+              <label for="roomType">Interested In</label>
+              <select id="roomType" name="roomType">
+                <option value="">Select a room type</option>
+                <option value="single">Single Room — $450/mo</option>
+                <option value="shared">Shared Room — $280/mo</option>
+                <option value="premium">Premium Suite — $750/mo</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your requirements or any questions you have..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-full">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+            <p class="form-note">We typically respond within 24 hours on business days.</p>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <i class="fa-solid fa-circle-check"></i>
+            <h3>Message Sent!</h3>
+            <p>Thank you for reaching out. Our team will get back to you within 24 hours.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="nav-logo footer-logo">
+              <span class="logo-icon"><i class="fa-solid fa-house-chimney"></i></span>
+              <span class="logo-text">Harmony<span class="gold">House</span></span>
+            </a>
+            <p>Providing safe, affordable, and high-quality student accommodation since 2012. Your comfort is our commitment.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" aria-label="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+          </div>
+          <div class="footer-links-col">
+            <h5>Quick Links</h5>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#rooms">Rooms &amp; Pricing</a></li>
+              <li><a href="#facilities">Facilities</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h5>Support</h5>
+            <ul>
+              <li><a href="#testimonials">Reviews</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+              <li><a href="#">FAQs</a></li>
+              <li><a href="#">Maintenance Request</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+          <div class="footer-newsletter">
+            <h5>Stay Updated</h5>
+            <p>Subscribe to our newsletter for availability updates, offers, and student living tips.</p>
+            <form class="newsletter-form" id="newsletterForm">
+              <input type="email" placeholder="Your email address" required />
+              <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 Harmony House. All rights reserved. Crafted with <i class="fa-solid fa-heart" style="color:#c9a96e;"></i> for students.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Terms of Service</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== BOOKING MODAL ===== -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal">
+      <button class="modal-close" id="modalClose"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-header">
+        <div class="modal-logo"><i class="fa-solid fa-house-chimney"></i></div>
+        <h3>Reserve Your Room</h3>
+        <p>Complete the form below and our team will confirm your booking within 24 hours.</p>
+      </div>
+      <form class="modal-form" id="modalForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="your@email.com" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Phone</label>
+            <input type="tel" placeholder="+44 7700 000000" />
+          </div>
+          <div class="form-group">
+            <label>Room Type</label>
+            <select id="modalRoomType">
+              <option value="">Select room</option>
+              <option value="single">Single Room — $450/mo</option>
+              <option value="shared">Shared Room — $280/mo</option>
+              <option value="premium">Premium Suite — $750/mo</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Move-in Date</label>
+            <input type="date" />
+          </div>
+          <div class="form-group">
+            <label>Duration</label>
+            <select>
+              <option value="">Select duration</option>
+              <option value="3">3 months</option>
+              <option value="6">6 months</option>
+              <option value="9">9 months (Academic Year)</option>
+              <option value="12">12 months</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Special Requirements</label>
+          <textarea rows="3" placeholder="Any special requirements or questions..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold btn-full">
+          <i class="fa-solid fa-calendar-check"></i> Confirm Reservation
+        </button>
+      </form>
+      <div class="modal-success" id="modalSuccess">
+        <i class="fa-solid fa-circle-check"></i>
+        <h3>Reservation Submitted!</h3>
+        <p>Thank you! We'll review your request and contact you within 24 hours to confirm your booking.</p>
+        <button class="btn btn-gold" id="modalSuccessClose">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
